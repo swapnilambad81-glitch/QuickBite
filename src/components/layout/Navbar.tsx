@@ -1,16 +1,20 @@
 "use client";
 
 import Link from "next/link";
-import { ShoppingBag, Menu, User, Search } from "lucide-react";
+import { ShoppingBag, Menu, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState, useEffect } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [cartCount, setCartCount] = useState(0);
+
+  const logoImage = PlaceHolderImages.find(img => img.id === 'vada-pav')?.imageUrl || 'https://picsum.photos/seed/vadapav/100/100';
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -24,9 +28,15 @@ export default function Navbar() {
       scrolled ? "bg-background/80 backdrop-blur-md border-b" : "bg-transparent"
     )}>
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2">
-          <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-            <ShoppingBag className="w-5 h-5 text-white" />
+        <Link href="/" className="flex items-center gap-2 group">
+          <div className="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center overflow-hidden transition-transform group-hover:scale-110">
+            <Image 
+              src={logoImage} 
+              alt="QuickBite Logo" 
+              width={40} 
+              height={40} 
+              className="object-cover h-full w-full"
+            />
           </div>
           <span className="font-headline text-xl font-bold tracking-tight">
             Quick<span className="text-primary">Bite</span>
