@@ -1,6 +1,5 @@
 import Hero from "@/components/home/Hero";
 import ProductCard from "@/components/menu/ProductCard";
-import AIRecommendations from "@/components/menu/AIRecommendations";
 import { MOCK_PRODUCTS } from "@/lib/store";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
@@ -13,16 +12,12 @@ export default function Home() {
     <div className="space-y-24 pb-24">
       <Hero />
 
-      <div className="container mx-auto px-4">
-        <AIRecommendations />
-      </div>
-
       <section className="container mx-auto px-4 space-y-12">
         <div className="flex flex-col sm:flex-row items-end justify-between gap-4">
           <div className="space-y-4 text-center sm:text-left">
-            <h2 className="text-4xl font-bold font-headline">Popular Bites</h2>
+            <h2 className="text-4xl font-bold font-headline">Popular Maharashtrian Bites</h2>
             <p className="text-muted-foreground text-lg max-w-xl">
-              Our most ordered items this week. Hand-picked for maximum satisfaction.
+              Authentic flavors of Maharashtra, served fresh and fast.
             </p>
           </div>
           <Link href="/menu">
@@ -48,7 +43,7 @@ export default function Home() {
             <div className="space-y-8">
               <h2 className="text-5xl font-extrabold leading-tight">Join the <br/><span className="text-primary">QuickBite</span> Community</h2>
               <p className="text-muted-foreground text-xl">
-                Unlock exclusive rewards, faster checkout, and personalized recommendations with a QuickBite account.
+                Experience the best traditional snacks and main courses delivered to your doorstep.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button size="lg" className="bg-primary h-14 px-8 rounded-full text-lg">Create Account</Button>
@@ -62,8 +57,8 @@ export default function Home() {
                   <div className="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-4">
                     <UtensilsCrossed className="w-6 h-6" />
                   </div>
-                  <h4 className="font-bold text-lg">Wide Variety</h4>
-                  <p className="text-sm text-muted-foreground">100+ Dishes</p>
+                  <h4 className="font-bold text-lg">Authentic Taste</h4>
+                  <p className="text-sm text-muted-foreground">Original Recipes</p>
                 </div>
                 <div className="bg-background/50 backdrop-blur-md p-6 rounded-3xl border border-border/50 translate-x-4">
                   <div className="w-12 h-12 bg-secondary/10 rounded-2xl flex items-center justify-center text-secondary mb-4">

@@ -14,6 +14,7 @@ import {
   Package
 } from "lucide-react";
 import { Progress } from "@/components/ui/progress";
+import Link from "next/link";
 
 const steps = [
   { label: "Pending", icon: Clock },
@@ -78,8 +79,8 @@ export default function OrdersPage() {
                     Delivery Address
                   </h3>
                   <div className="p-4 rounded-2xl bg-muted/30 text-sm leading-relaxed">
-                    123 Culinary Drive, Food District<br/>
-                    Apt 4B, Metro City, 90210
+                    Apt 4B, Shivaji Nagar, Pune<br/>
+                    Maharashtra, 411005
                   </div>
                 </div>
                 <div className="space-y-4">
@@ -92,7 +93,7 @@ export default function OrdersPage() {
                       MS
                     </div>
                     <div>
-                      <p className="text-sm font-bold">Marcus Swift</p>
+                      <p className="text-sm font-bold">Rahul Deshmukh</p>
                       <p className="text-xs text-muted-foreground">Fastest deliverer</p>
                     </div>
                     <Button variant="ghost" size="icon" className="ml-auto text-primary">
@@ -109,9 +110,9 @@ export default function OrdersPage() {
             <Card className="border-none bg-card">
               <CardContent className="p-6 divide-y">
                 {[
-                  { name: "Flame Burger", qty: 2, price: 25.98 },
-                  { name: "Neon Margherita", qty: 1, price: 14.50 },
-                  { name: "Midnight Sushi", qty: 1, price: 18.00 },
+                  { name: "Special Misal Pav", qty: 2, price: 240 },
+                  { name: "Classic Vada Pav", qty: 3, price: 90 },
+                  { name: "Chilled Solkadhi", qty: 1, price: 60 },
                 ].map((item, i) => (
                   <div key={i} className="py-4 flex items-center justify-between first:pt-0 last:pb-0">
                     <div className="flex items-center gap-4">
@@ -120,7 +121,7 @@ export default function OrdersPage() {
                       </div>
                       <p className="font-bold">{item.name}</p>
                     </div>
-                    <p className="font-bold font-headline">${item.price.toFixed(2)}</p>
+                    <p className="font-bold font-headline">₹{item.price.toFixed(0)}</p>
                   </div>
                 ))}
               </CardContent>
@@ -136,22 +137,22 @@ export default function OrdersPage() {
              <CardContent className="space-y-4">
                <div className="flex justify-between text-sm">
                  <span className="text-muted-foreground">Subtotal</span>
-                 <span className="font-medium">$58.48</span>
+                 <span className="font-medium">₹390</span>
                </div>
                <div className="flex justify-between text-sm">
                  <span className="text-muted-foreground">Delivery Fee</span>
                  <span className="font-medium text-green-500">FREE</span>
                </div>
                <div className="flex justify-between text-sm">
-                 <span className="text-muted-foreground">Platform Fee</span>
-                 <span className="font-medium">$1.50</span>
+                 <span className="text-muted-foreground">Packaging Fee</span>
+                 <span className="font-medium">₹10</span>
                </div>
                <div className="pt-4 border-t flex justify-between items-end">
                  <div>
                    <p className="text-xs text-muted-foreground uppercase tracking-widest font-bold">Total Amount</p>
-                   <p className="text-3xl font-black text-primary">$59.98</p>
+                   <p className="text-3xl font-black text-primary">₹400</p>
                  </div>
-                 <Badge variant="outline" className="mb-1 border-primary/20 bg-primary/5 text-primary">COD</Badge>
+                 <Badge variant="outline" className="mb-1 border-primary/20 bg-primary/5 text-primary">UPI</Badge>
                </div>
              </CardContent>
            </Card>

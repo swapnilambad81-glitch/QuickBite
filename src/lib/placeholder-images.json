@@ -1,46 +1,46 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-burger",
-      "description": "Juicy gourmet burger with fresh vegetables",
-      "imageUrl": "https://picsum.photos/seed/burger/1200/800",
-      "imageHint": "gourmet burger"
+      "id": "misal-pav",
+      "description": "Spicy Misal Pav with farsan and lemon",
+      "imageUrl": "https://picsum.photos/seed/misal/600/400",
+      "imageHint": "misal pav"
     },
     {
-      "id": "item-pizza",
-      "description": "Wood-fired Margherita pizza",
-      "imageUrl": "https://picsum.photos/seed/pizza/600/400",
-      "imageHint": "margherita pizza"
+      "id": "vada-pav",
+      "description": "Authentic Mumbai Vada Pav",
+      "imageUrl": "https://picsum.photos/seed/vadapav/600/400",
+      "imageHint": "vada pav"
     },
     {
-      "id": "item-sushi",
-      "description": "Fresh assorted sushi platter",
-      "imageUrl": "https://picsum.photos/seed/sushi/600/400",
-      "imageHint": "sushi platter"
+      "id": "puran-poli",
+      "description": "Sweet Puran Poli with ghee",
+      "imageUrl": "https://picsum.photos/seed/puranpoli/600/400",
+      "imageHint": "puran poli"
     },
     {
-      "id": "item-salad",
-      "description": "Healthy Mediterranean salad bowl",
-      "imageUrl": "https://picsum.photos/seed/salad/600/400",
-      "imageHint": "healthy salad"
+      "id": "pav-bhaji",
+      "description": "Buttery Pav Bhaji with onions",
+      "imageUrl": "https://picsum.photos/seed/pavbhaji/600/400",
+      "imageHint": "pav bhaji"
     },
     {
-      "id": "item-tacos",
-      "description": "Authentic street tacos with lime",
-      "imageUrl": "https://picsum.photos/seed/tacos/600/400",
-      "imageHint": "mexican tacos"
+      "id": "thalipeeth",
+      "description": "Healthy Multigrain Thalipeeth",
+      "imageUrl": "https://picsum.photos/seed/thalipeeth/600/400",
+      "imageHint": "thalipeeth"
     },
     {
-      "id": "item-pasta",
-      "description": "Creamy fettuccine alfredo",
-      "imageUrl": "https://picsum.photos/seed/pasta/600/400",
-      "imageHint": "pasta fettuccine"
+      "id": "modak",
+      "description": "Steamed Ukadiche Modak",
+      "imageUrl": "https://picsum.photos/seed/modak/600/400",
+      "imageHint": "modak"
     },
     {
-      "id": "admin-stats",
-      "description": "Business analytics dashboard visualization",
-      "imageUrl": "https://picsum.photos/seed/stats/1000/600",
-      "imageHint": "analytics chart"
+      "id": "solkadhi",
+      "description": "Refreshing Pink Solkadhi",
+      "imageUrl": "https://picsum.photos/seed/solkadhi/600/400",
+      "imageHint": "solkadhi drink"
     }
   ]
 }

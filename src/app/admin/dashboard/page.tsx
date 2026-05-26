@@ -6,13 +6,11 @@ import {
   TrendingUp, 
   Users, 
   ShoppingBag, 
-  DollarSign, 
   Plus, 
   ArrowUpRight, 
   Package, 
   Clock,
-  Wand2,
-  Loader2
+  IndianRupee
 } from "lucide-react";
 import { 
   Bar, 
@@ -22,13 +20,9 @@ import {
   Tooltip,
 } from "recharts";
 import { ChartContainer, ChartTooltipContent } from "@/components/ui/chart";
-import { adminAIMenuDescriptionGenerator } from "@/ai/flows/admin-ai-menu-description-generator";
-import { useState } from "react";
-import { Textarea } from "@/components/ui/textarea";
-import { useToast } from "@/hooks/use-toast";
 
 const stats = [
-  { label: "Total Revenue", value: "$42,582.00", icon: DollarSign, trend: "+12.5%", trendUp: true },
+  { label: "Total Revenue", value: "₹42,582", icon: IndianRupee, trend: "+12.5%", trendUp: true },
   { label: "Active Orders", value: "84", icon: ShoppingBag, trend: "+5.2%", trendUp: true },
   { label: "Total Customers", value: "1,240", icon: Users, trend: "+18.2%", trendUp: true },
   { label: "Growth", value: "24.5%", icon: TrendingUp, trend: "+4.1%", trendUp: true },
@@ -45,26 +39,6 @@ const salesData = [
 ];
 
 export default function AdminDashboard() {
-  const [aiLoading, setAiLoading] = useState(false);
-  const [generatedDesc, setGeneratedDesc] = useState("");
-  const { toast } = useToast();
-
-  const handleGenerateDescription = async () => {
-    setAiLoading(true);
-    try {
-      const result = await adminAIMenuDescriptionGenerator({
-        ingredients: ["Angus beef", "truffle mayo", "caramelized onions", "brioche bun"],
-        tone: "luxurious and appetizing"
-      });
-      setGeneratedDesc(result.description);
-      toast({ title: "AI Generated!", description: "Description created successfully." });
-    } catch (err) {
-      toast({ variant: "destructive", title: "AI Error", description: "Failed to generate description." });
-    } finally {
-      setAiLoading(false);
-    }
-  };
-
   return (
     <div className="container mx-auto px-4 pt-32 pb-24 space-y-8">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -122,48 +96,15 @@ export default function AdminDashboard() {
         </Card>
 
         <Card className="border-none bg-card">
-          <CardHeader className="flex flex-row items-center justify-between">
-            <div className="space-y-1">
-              <CardTitle>AI Content Hub</CardTitle>
-              <CardDescription>Automate your menu copy.</CardDescription>
-            </div>
-            <div className="w-8 h-8 bg-secondary/10 rounded-full flex items-center justify-center text-secondary">
-              <Wand2 className="w-4 h-4" />
-            </div>
-          </CardHeader>
-          <CardContent className="space-y-6">
-            <div className="p-4 rounded-xl bg-muted/50 border space-y-3">
-              <p className="text-xs font-bold uppercase text-muted-foreground">New Item Test: Truffle Burger</p>
-              <Textarea 
-                placeholder="Description will appear here..." 
-                className="bg-transparent border-none resize-none h-32 focus-visible:ring-0 p-0 text-sm italic"
-                value={generatedDesc}
-                readOnly
-              />
-            </div>
-            <Button 
-              className="w-full bg-secondary hover:bg-secondary/90 h-12"
-              onClick={handleGenerateDescription}
-              disabled={aiLoading}
-            >
-              {aiLoading ? <Loader2 className="w-4 h-4 mr-2 animate-spin" /> : <Wand2 className="w-4 h-4 mr-2" />}
-              Generate Copy
-            </Button>
-          </CardContent>
-        </Card>
-      </div>
-
-      <div className="grid lg:grid-cols-3 gap-8">
-        <Card className="border-none bg-card">
           <CardHeader>
             <CardTitle>Recent Orders</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="space-y-6">
               {[
-                { id: "#QB-1024", user: "Alice Johnson", items: 2, status: "Preparing", time: "2 min ago" },
-                { id: "#QB-1023", user: "Bob Smith", items: 5, status: "Shipped", time: "15 min ago" },
-                { id: "#QB-1022", user: "Charlie Davis", items: 1, status: "Delivered", time: "45 min ago" },
+                { id: "#QB-1024", user: "Ajit Mane", items: 2, status: "Preparing", time: "2 min ago" },
+                { id: "#QB-1023", user: "Sushil Kumar", items: 5, status: "Shipped", time: "15 min ago" },
+                { id: "#QB-1022", user: "Meena Tai", items: 1, status: "Delivered", time: "45 min ago" },
               ].map((order, i) => (
                 <div key={i} className="flex items-center justify-between p-4 rounded-2xl bg-muted/30 hover:bg-muted/50 transition-colors cursor-pointer">
                   <div className="flex items-center gap-4">
@@ -193,8 +134,10 @@ export default function AdminDashboard() {
             <Button variant="link" className="w-full mt-4 text-primary">View All Orders</Button>
           </CardContent>
         </Card>
+      </div>
 
-        <Card className="lg:col-span-2 border-none bg-card">
+      <div className="grid lg:grid-cols-3 gap-8">
+        <Card className="lg:col-span-3 border-none bg-card">
            <CardHeader>
              <CardTitle>Popular Categories</CardTitle>
              <CardDescription>Order distribution by food type.</CardDescription>

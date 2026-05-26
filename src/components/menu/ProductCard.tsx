@@ -51,7 +51,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           <h3 className="font-headline font-bold text-lg leading-tight group-hover:text-primary transition-colors">
             {product.name}
           </h3>
-          <span className="font-headline font-bold text-primary">${product.price.toFixed(2)}</span>
+          <span className="font-headline font-bold text-primary">₹{product.price.toFixed(0)}</span>
         </div>
         <p className="text-muted-foreground text-xs line-clamp-2">
           {product.description}
