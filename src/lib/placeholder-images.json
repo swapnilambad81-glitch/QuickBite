@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-burger",
+      "description": "Juicy gourmet burger with fresh vegetables",
+      "imageUrl": "https://picsum.photos/seed/burger/1200/800",
+      "imageHint": "gourmet burger"
+    },
+    {
+      "id": "item-pizza",
+      "description": "Wood-fired Margherita pizza",
+      "imageUrl": "https://picsum.photos/seed/pizza/600/400",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "item-sushi",
+      "description": "Fresh assorted sushi platter",
+      "imageUrl": "https://picsum.photos/seed/sushi/600/400",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "item-salad",
+      "description": "Healthy Mediterranean salad bowl",
+      "imageUrl": "https://picsum.photos/seed/salad/600/400",
+      "imageHint": "healthy salad"
+    },
+    {
+      "id": "item-tacos",
+      "description": "Authentic street tacos with lime",
+      "imageUrl": "https://picsum.photos/seed/tacos/600/400",
+      "imageHint": "mexican tacos"
+    },
+    {
+      "id": "item-pasta",
+      "description": "Creamy fettuccine alfredo",
+      "imageUrl": "https://picsum.photos/seed/pasta/600/400",
+      "imageHint": "pasta fettuccine"
+    },
+    {
+      "id": "admin-stats",
+      "description": "Business analytics dashboard visualization",
+      "imageUrl": "https://picsum.photos/seed/stats/1000/600",
+      "imageHint": "analytics chart"
+    }
+  ]
 }
