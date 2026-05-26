@@ -1,4 +1,5 @@
-export type Category = 'All' | 'Burgers' | 'Pizza' | 'Sushi' | 'Salads' | 'Desserts' | 'Drinks';
+
+export type Category = 'All' | 'Snacks' | 'Main Course' | 'Desserts' | 'Drinks';
 
 export interface Product {
   id: string;

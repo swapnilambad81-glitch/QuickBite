@@ -1,27 +1,33 @@
 {
   "placeholderImages": [
     {
+      "id": "hero-maharashtra",
+      "description": "Traditional Maharashtrian Thali",
+      "imageUrl": "https://picsum.photos/seed/maharashtrian-food/1200/800",
+      "imageHint": "maharashtrian thali"
+    },
+    {
       "id": "misal-pav",
       "description": "Spicy Misal Pav with farsan and lemon",
-      "imageUrl": "https://picsum.photos/seed/misal/600/400",
+      "imageUrl": "https://picsum.photos/seed/misal-pav/600/400",
       "imageHint": "misal pav"
     },
     {
       "id": "vada-pav",
       "description": "Authentic Mumbai Vada Pav",
-      "imageUrl": "https://picsum.photos/seed/vadapav/600/400",
+      "imageUrl": "https://picsum.photos/seed/vada-pav/600/400",
       "imageHint": "vada pav"
     },
     {
       "id": "puran-poli",
       "description": "Sweet Puran Poli with ghee",
-      "imageUrl": "https://picsum.photos/seed/puranpoli/600/400",
+      "imageUrl": "https://picsum.photos/seed/puran-poli/600/400",
       "imageHint": "puran poli"
     },
     {
       "id": "pav-bhaji",
       "description": "Buttery Pav Bhaji with onions",
-      "imageUrl": "https://picsum.photos/seed/pavbhaji/600/400",
+      "imageUrl": "https://picsum.photos/seed/pav-bhaji/600/400",
       "imageHint": "pav bhaji"
     },
     {

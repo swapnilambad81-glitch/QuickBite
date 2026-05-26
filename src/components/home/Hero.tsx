@@ -1,3 +1,4 @@
+
 import { Button as UIButton } from "@/components/ui/button";
 import { ArrowRight, Star, Clock, ChefHat } from "lucide-react";
 import Image from "next/image";
@@ -5,7 +6,7 @@ import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function Hero() {
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-burger');
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-maharashtra');
 
   return (
     <section className="relative pt-32 pb-20 overflow-hidden">
@@ -19,15 +20,15 @@ export default function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
             </span>
-            Faster than ever delivery
+            Authentic Maharashtrian Flavors
           </div>
 
           <h1 className="text-5xl lg:text-7xl leading-tight font-extrabold font-headline">
-            Craving <span className="gradient-text">Delivered</span> to Your Door.
+            Tradition <span className="gradient-text">Served</span> with Love.
           </h1>
 
           <p className="text-muted-foreground text-lg max-w-lg leading-relaxed">
-            From sizzling burgers to fresh sushi, discover the best culinary experiences delivered fast and fresh.
+            From the spicy Misal Pav of Kolhapur to the sweet Puran Poli of Pune, experience the true soul of Maharashtra delivered to your doorstep.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
@@ -59,7 +60,7 @@ export default function Hero() {
                 <Clock className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <p className="font-bold">20 min</p>
+                <p className="font-bold">25 min</p>
                 <p className="text-xs text-muted-foreground">Avg. Delivery</p>
               </div>
             </div>
@@ -70,11 +71,11 @@ export default function Hero() {
           <div className="relative w-full aspect-square max-w-lg mx-auto">
             <div className="absolute inset-0 rounded-[2.5rem] overflow-hidden rotate-3 shadow-2xl border-8 border-background z-10">
               <Image 
-                src={heroImage?.imageUrl || 'https://picsum.photos/seed/burger/1200/800'} 
-                alt="Delicious Burger" 
+                src={heroImage?.imageUrl || 'https://picsum.photos/seed/maharashtra/1200/800'} 
+                alt="Delicious Maharashtrian Food" 
                 fill 
                 className="object-cover"
-                data-ai-hint="gourmet burger"
+                data-ai-hint="maharashtrian food"
               />
             </div>
             <div className="absolute inset-0 bg-primary rounded-[2.5rem] -rotate-3 -z-10" />
@@ -84,8 +85,8 @@ export default function Hero() {
                 <ChefHat className="w-6 h-6" />
               </div>
               <div>
-                <p className="text-sm font-bold">Top Chef Selection</p>
-                <p className="text-[10px] text-muted-foreground">Fresh Ingredients Only</p>
+                <p className="text-sm font-bold">Grandma's Secret Recipes</p>
+                <p className="text-[10px] text-muted-foreground">Pure & Authentic</p>
               </div>
             </div>
 
@@ -93,12 +94,12 @@ export default function Hero() {
               <div className="flex -space-x-3">
                 {[1,2,3].map(i => (
                   <div key={i} className="w-10 h-10 rounded-full border-2 border-background overflow-hidden relative">
-                    <Image src={`https://picsum.photos/seed/${i+10}/100/100`} alt="user" fill className="object-cover" />
+                    <Image src={`https://picsum.photos/seed/${i+50}/100/100`} alt="user" fill className="object-cover" />
                   </div>
                 ))}
               </div>
               <div>
-                <p className="text-sm font-bold">12k+ Happy Customers</p>
+                <p className="text-sm font-bold">25k+ Local Foodies</p>
                 <div className="flex gap-0.5">
                   {[1,2,3,4,5].map(i => <Star key={i} className="w-3 h-3 text-yellow-500 fill-yellow-500" />)}
                 </div>
